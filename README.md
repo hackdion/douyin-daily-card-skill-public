@@ -132,3 +132,21 @@ node scripts/validate-public-tools.mjs
 - 继续增强积木式 HTML 编辑器，补模块删减和拖拽。
 - 把模板配方注册表进一步接入 CLI（命令行工具）。
 - 在 CLI 稳定后再封装 MCP（Model Context Protocol，模型上下文协议）服务。
+
+<!-- hackdion-sponsor:start -->
+
+---
+
+<a name="sponsor"></a>
+
+## ☕ 支持作者 · Sponsor
+
+如果这个项目帮到了你，欢迎用微信请我喝杯咖啡。谢谢你的支持！
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hackdion/github-open-source-suite/refs/heads/main/docs/sponsor/wechat.png" alt="微信扫码支持 hackdion · WeChat Pay" width="260">
+  <br>
+  <sub>微信扫码支持 · WeChat Pay</sub>
+</p>
+
+<!-- hackdion-sponsor:end -->
