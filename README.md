@@ -141,12 +141,21 @@ node scripts/validate-public-tools.mjs
 
 ## ☕ 支持作者 · Sponsor
 
-如果这个项目帮到了你，欢迎用微信请我喝杯咖啡。谢谢你的支持！
+如果这个项目帮到了你，欢迎请我喝杯咖啡。谢谢你的支持！
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hackdion/github-open-source-suite/refs/heads/main/docs/sponsor/wechat.png" alt="微信扫码支持 hackdion · WeChat Pay" width="260">
-  <br>
-  <sub>微信扫码支持 · WeChat Pay</sub>
+  <a href="https://paypal.me/hackdion"><strong>💙 Support via PayPal</strong></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hackdion/github-open-source-suite/refs/heads/main/docs/sponsor/wechat.png" alt="微信支付 · WeChat Pay" width="260">
+  <img src="https://raw.githubusercontent.com/hackdion/github-open-source-suite/refs/heads/main/docs/sponsor/alipay.png" alt="支付宝 · Alipay" width="235">
+</p>
+
+<p align="center">
+  <a href="https://github.com/hackdion/github-open-source-suite/blob/main/docs/sponsor/wechat.png">微信支付 · WeChat Pay</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/hackdion/github-open-source-suite/blob/main/docs/sponsor/alipay.png">支付宝 · Alipay</a>
 </p>
 
 <!-- hackdion-sponsor:end -->
